@@ -71,7 +71,8 @@ impl PacketSourceConf for WireGuardConf {
                 Some(25),
                 index,
                 None,
-            );
+            )
+            .expect("Patched for trainer-assistant. Hope you never see this.");
 
             let peer = Arc::new(Mutex::new(WireGuardPeer {
                 tunnel,
